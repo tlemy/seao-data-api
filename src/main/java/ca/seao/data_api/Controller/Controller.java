@@ -12,4 +12,10 @@ public class Controller
 	{
 		return "Up";
 	}
+	
+	@GetMapping("awards")
+	public String getAllAwards()
+	{
+		return "";
+	}
 }
