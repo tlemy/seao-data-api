@@ -39,7 +39,7 @@ public class SupplierRepository
 				while (rs.next())
 				{
 					Long amountCents = Long.parseLong(rs.getString("amount_cents"));
-					suppliers.add(new Supplier(0, rs.getString("supplier_name"), null, amountCents));
+					suppliers.add(new Supplier(null, rs.getString("supplier_name"), null, amountCents));
 				}
 				return suppliers;
 			}

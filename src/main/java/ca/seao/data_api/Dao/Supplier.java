@@ -2,7 +2,7 @@ package ca.seao.data_api.Dao;
 
 public class Supplier
 {
-    private int awardId;
+	private Integer awardId;
 
     private String seaoName;
 
@@ -10,7 +10,7 @@ public class Supplier
     
     private Long amountCents;
 
-    public Supplier(int awardId, String seaoName, String seaoId, Long amountCents)
+    public Supplier(Integer awardId, String seaoName, String seaoId, Long amountCents)
     {
         this.awardId = awardId;
         this.seaoName = seaoName;
@@ -18,7 +18,7 @@ public class Supplier
         this.amountCents = amountCents;
     }
 
-    public int getAwardId()
+    public Integer getAwardId()
     {
         return awardId;
     }
