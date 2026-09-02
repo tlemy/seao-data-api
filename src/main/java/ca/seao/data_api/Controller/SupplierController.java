@@ -25,8 +25,8 @@ public class SupplierController
 	}
 	
 	@GetMapping("multi-with-amount")
-	public List<Supplier> getMultipleWithAmount(@RequestParam int minAmount, @RequestParam int limit)
+	public List<Supplier> getMultipleWithAmount(@RequestParam Long maxAmount, @RequestParam int limit)
 	{
-		return supplierService.getMultipleWithAmount(minAmount, limit);
+		return supplierService.getMultipleWithAmount(maxAmount, limit);
 	}
 }

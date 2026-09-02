@@ -25,11 +25,11 @@ public class SupplierRepository
 		this.conf = conf;
 	}
 	
-	public List<Supplier> selectMultipleWithAmount(int minAmount, int limit)
+	public List<Supplier> selectMultipleWithAmount(Long maxAmount, int limit)
 	{
 		try (PreparedStatement stmt = src.getConnection().prepareCall(conf.getSupplierMultiSelectWithAmount()))
 		{
-			stmt.setInt(1, minAmount);
+			stmt.setLong(1, maxAmount);
 			stmt.setInt(2, limit);
 			
 			try (ResultSet rs = stmt.executeQuery())
@@ -38,8 +38,8 @@ public class SupplierRepository
 						
 				while (rs.next())
 				{
-					Long amountCents = Long.parseLong(rs.getString("amount_cents"));
-					suppliers.add(new Supplier(null, rs.getString("supplier_name"), null, amountCents));
+					Long amount = Long.parseLong(rs.getString("amount"));
+					suppliers.add(new Supplier(null, rs.getString("supplier_name"), null, amount	));
 				}
 				return suppliers;
 			}

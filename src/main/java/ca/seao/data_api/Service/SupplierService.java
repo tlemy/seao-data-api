@@ -17,8 +17,8 @@ public class SupplierService
 		this.repo = repo;
 	}
 	
-	public List<Supplier> getMultipleWithAmount(int minAmount, int limit)
+	public List<Supplier> getMultipleWithAmount(Long maxAmount, int limit)
 	{
-		return repo.selectMultipleWithAmount(minAmount, limit);
+		return repo.selectMultipleWithAmount(maxAmount, limit);
 	}
 }
