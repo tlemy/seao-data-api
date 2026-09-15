@@ -21,6 +21,9 @@ public class ApplicationConfig
 	
 	@Value("${data.sql.supplier.multi.select.with.amount}")
 	private String supplierMultiSelectWithAmount;
+	
+	@Value("${data.sql.tender.month.count.all}")
+	private String tenderPerMonthAll;
 
 	public String getDbUrl()
     {
@@ -42,23 +45,8 @@ public class ApplicationConfig
 		return supplierMultiSelectWithAmount;
 	}
     
-    public void setDbUrl(String dbUrl)
+    public String getTenderPerMonthAll()
     {
-		this.dbUrl = dbUrl;
-	}
-
-	public void setDbUser(String dbUser)
-	{
-		this.dbUser = dbUser;
-	}
-
-	public void setDbPass(String dbPass)
-	{
-		this.dbPass = dbPass;
-	}
-	
-	public void setSupplierMultiSelectWithAmount(String supplierMultiSelectWithAmount)
-	{
-		this.supplierMultiSelectWithAmount = supplierMultiSelectWithAmount;
+		return tenderPerMonthAll;
 	}
 }
