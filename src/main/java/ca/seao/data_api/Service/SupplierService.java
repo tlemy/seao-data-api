@@ -2,12 +2,12 @@ package ca.seao.data_api.Service;
 
 import java.util.List;
 
-import org.springframework.stereotype.Repository;
+import org.springframework.stereotype.Service;
 
 import ca.seao.data_api.Dao.Supplier;
 import ca.seao.data_api.Repository.SupplierRepository;
 
-@Repository
+@Service
 public class SupplierService
 {
 	private SupplierRepository repo;

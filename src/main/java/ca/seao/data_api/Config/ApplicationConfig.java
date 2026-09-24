@@ -24,6 +24,9 @@ public class ApplicationConfig
 	
 	@Value("${data.sql.tender.month.count.all}")
 	private String tenderPerMonthAll;
+	
+	@Value("${data.sql.item.select.by.supplier}")
+	private String itemsForSupplier;
 
 	public String getDbUrl()
     {
@@ -49,4 +52,9 @@ public class ApplicationConfig
     {
 		return tenderPerMonthAll;
 	}
+    
+    public String getItemsForSupplier()
+    {
+    	return itemsForSupplier;
+    }
 }

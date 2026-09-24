@@ -2,13 +2,13 @@ package ca.seao.data_api.Service;
 
 import java.util.List;
 
-import org.springframework.stereotype.Repository;
+import org.springframework.stereotype.Service;
 
 import ca.seao.data_api.Dao.TenderPerMonth;
 import ca.seao.data_api.Enum.Industry;
 import ca.seao.data_api.Repository.TenderRepository;
 
-@Repository
+@Service
 public class TenderService
 {
 	private TenderRepository repo;

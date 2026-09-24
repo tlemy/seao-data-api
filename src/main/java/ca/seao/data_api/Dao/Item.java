@@ -1,48 +1,92 @@
 package ca.seao.data_api.Dao;
 
+import java.sql.Date;
+
 public class Item
 {
-    private int tenderId;
+	private String classId;
+	
+	private String classDesc;
+	
+	private String title;
+	
+	private String procurementMethod;
+	
+	private String procurementCategory;
+	
+	private String seaoStatus;
+	
+	private String buyer;
+	
+	private String seller;
+	
+	private int amount;
+	
+	private Date startDate;
+	
+	public Item(String classId, String classDesc, String title, 
+				String procurementMethod, String procurementCategory,
+				String seaoStatus, String buyer, String seller, int amount, Date startDate)
+	{
+		this.classId = classId;
+		this.classDesc = classDesc;
+		this.title = title;
+		this.procurementMethod = procurementMethod;
+		this.procurementCategory = procurementCategory;
+		this.seaoStatus = seaoStatus;
+		this.buyer = buyer;
+		this.seller = seller;
+		this.amount = amount;
+		this.startDate = startDate;
+	}
+	
+	public String getClassId()
+	{
+		return classId;
+	}
 
-    private String seaoId;
+	public String getClassDesc()
+	{
+		return classDesc;
+	}
 
-    private String seaoDescription;
+	public String getTitle()
+	{
+		return title;
+	}
 
-    private String classId;
+	public String getProcurementMethod()
+	{
+		return procurementMethod;
+	}
 
-    private String classDesc;
+	public String getProcurementCategory()
+	{
+		return procurementCategory;
+	}
 
-    public Item(int tenderId, String seaoId, String seaoDescription, String classId, String classDesc)
-    {
-        this.tenderId = tenderId;
-        this.seaoId = seaoId;
-        this.seaoDescription = seaoDescription;
-        this.classId = classId;
-        this.classDesc = classDesc;
-    }
+	public String getSeaoStatus()
+	{
+		return seaoStatus;
+	}
 
-    public int getTenderId()
-    {
-        return tenderId;
-    }
+	public String getBuyer()
+	{
+		return buyer;
+	}
 
-    public String getSeaoId()
-    {
-        return seaoId;
-    }
+	public String getSeller()
+	{
+		return seller;
+	}
 
-    public String getSeaoDescription()
-    {
-        return seaoDescription;
-    }
+	public int getAmount()
+	{
+		return amount;
+	}
 
-    public String getClassId()
-    {
-        return classId;
-    }
-
-    public String getClassDesc()
-    {
-        return classDesc;
-    }
+	public Date getStartDate()
+	{
+		return startDate;
+	}
 }
